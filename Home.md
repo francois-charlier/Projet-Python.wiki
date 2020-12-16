@@ -3,7 +3,7 @@ Chacun a fait deux grosses fonctions/méthodes et le reste est commun.
 
 ### Matthew Everard : 
 
-> Matthew s'est principalement occupé de la partie console plus particulièrement des fonctions deroulement_partie et jouer_tour
+> Matthew s'est principalement occupé de la partie console plus particulièrement des fonctions deroulement_partie et jouer_tour\n
 > Matthew a fais la class Joueur
 > Matthew a fais la class Plateau
 > Il a également participé à la création du fichier kv
