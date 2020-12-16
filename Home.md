@@ -1,5 +1,5 @@
 Durant le création de notre projet nous avons divisés le travail comme ceci : 
-***
+
 Chacun a fait deux grosses fonctions/méthodes et le reste est commun.
 
 ### Matthew Everard : 
