@@ -18,3 +18,14 @@ Chacun a fait deux grosses fonctions/méthodes et le reste est commun.
 
 * François s'est principalement occupé de la class MenuJouer, qui permet de jouer une partie dans l'interface graphique
 * Il a également participé à la création du fichier kv
+
+
+***
+
+***
+
+***
+
+***
+
+***
