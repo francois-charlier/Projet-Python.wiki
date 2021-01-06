@@ -1,6 +1,6 @@
 # Cahier de charge du projet « Quantik Game »
 ### Présentation de l’entreprise  
-Il y a de client à part entière car le projet consiste à créer un jeu en ligne à
+Il n'y a pas de client à part entière car le projet consiste à créer un jeu en ligne à
 destination de tout le monde.  
 ### Présentation du projet  
 Dans le cadre du cours de développement informatique de bloc deux à l’EPHEC,
