@@ -56,19 +56,4 @@ nécessaire.
 ### Planification  
 Le MVP doit rendu pour la date butoir du 23 octobre et sa séance de test se
 déroulera deux semaines plus tard.
-Nous n’avons pas encore d’échéance pour la remise du projet final.
-
-# Diagramme d’architecture du projet  
-![](https://im.ezgif.com/tmp/ezgif-1-6b3a74ae7d85.png)  
-
-### Explications :  
-Lors d’un lancement en interface console, les deux joueurs jouent sur une
-même machine.  
-Lors du lancement en interface graphique, un joueur jouera le rôle de serveur
-et l’autre le rôle de client, ce qui permettra une communication entre les deux.  
-
-Cette communication est créée grâce à la librairie python appelée «socket ».  
-
-Une base de données permet de stocker toutes les parties jouées avec le nom
-des deux joueurs, le nombre de coup ainsi que la date à laquelle la partie a été
-jouée.
+Nous n’avons pas encore d’échéance pour la remise du projet final.  
