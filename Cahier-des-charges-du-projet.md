@@ -58,18 +58,6 @@ Le MVP doit rendu pour la date butoir du 23 octobre et sa séance de test se
 déroulera deux semaines plus tard.
 Nous n’avons pas encore d’échéance pour la remise du projet final.
 
-  
-# Diagramme UML du projet
-![](https://im.ezgif.com/tmp/ezgif-1-167b6bff2718.png)  
-
-### Explication :  
-Une partie contient deux joueurs qui ont chacun un pseudo ainsi que 8 pièces.
-Elle contient également un plateau qui peut contenir un maximum de 16
-pièces.  
-Un historique stocke toutes les parties jouées dont le pseudo des deux joueurs,
-le nombre de coup qu’à durer la partie ainsi que la durée.  
-
-
 # Diagramme d’architecture du projet  
 ![](https://im.ezgif.com/tmp/ezgif-1-6b3a74ae7d85.png)  
 
